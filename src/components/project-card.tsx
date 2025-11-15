@@ -26,7 +26,7 @@ const Projects = [
       "Supabase (PostgreSQL + Auth)",
       "Drizzle ORM",
     ],
-    link: "https://homelesswap.finance/",
+    link: "https://system-610c91zz8-hamza-alarjas-projects.vercel.app/",
     sourceCode: "https://github.com/Hamza-Alarja/system",
   },
 
@@ -43,7 +43,7 @@ const Projects = [
       "Cross-chain compatibility with popular blockchains",
     ],
     technologies: ["Next.js", "Tailwind CSS"],
-    link: "https://homelessswap.com/",
+    link: "https://www.homelesswap.finance/",
     sourceCode: "Private Repository (Frontend contribution only)",
   },
   {
